@@ -48,6 +48,11 @@ function handleLogin(event) {
       `Welcome, ${username}! (demo — no account was checked)`,
       "success"
     );
+    // Wire the demo flow to the app home. Brief pause so the success
+    // message is visible before navigating. (Real auth is a later change.)
+    setTimeout(() => {
+      window.location.href = "index.html";
+    }, 900);
   });
 }
 
