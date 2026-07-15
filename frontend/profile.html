@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile · My Tasks</title>
+
+  <!-- Tailwind CSS (CDN) — same stack as the main todo app -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Inter (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  </style>
+</head>
+
+<body
+  class="h-full min-h-screen bg-gradient-to-br from-violet-100 via-sky-100 to-cyan-100
+         text-slate-800 antialiased"
+>
+  <main class="mx-auto flex min-h-screen max-w-[900px] flex-col items-center justify-center px-4 py-10">
+    <!-- Profile card -->
+    <section
+      class="w-full max-w-md rounded-3xl bg-white/80 p-8 text-center shadow-xl
+             shadow-indigo-200/50 backdrop-blur-md sm:p-10"
+      aria-labelledby="profile-heading"
+    >
+      <!-- Avatar: initials placeholder, filled by JS -->
+      <div
+        id="profile-avatar"
+        class="mx-auto mb-6 flex h-24 w-24 items-center justify-center rounded-full
+               bg-gradient-to-br from-indigo-600 to-sky-500 text-3xl font-bold
+               text-white shadow-lg shadow-indigo-300/50"
+        aria-hidden="true"
+      ></div>
+
+      <h1 id="profile-heading" class="sr-only">User profile</h1>
+
+      <!-- Name -->
+      <p
+        id="profile-name"
+        class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+      ></p>
+
+      <!-- Username -->
+      <p id="profile-username" class="mt-1 text-base font-medium text-indigo-600"></p>
+
+      <!-- Back to tasks -->
+      <a
+        href="index.html"
+        class="mt-8 inline-flex items-center gap-2 rounded-full bg-indigo-600 px-5 py-2.5
+               text-sm font-semibold text-white shadow-md shadow-indigo-300/50
+               transition duration-200 hover:-translate-y-0.5 hover:bg-indigo-700
+               hover:shadow-lg focus:outline-none focus-visible:ring-2
+               focus-visible:ring-indigo-400 focus-visible:ring-offset-2"
+      >
+        <span aria-hidden="true">&larr;</span>
+        Back to tasks
+      </a>
+    </section>
+  </main>
+
+  <script src="profile.js"></script>
+</body>
+</html>
