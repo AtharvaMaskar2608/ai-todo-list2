@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in · My Tasks</title>
+
+  <!-- Inter font (same Google Fonts source the project uses) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="login.css" />
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <main class="login-wrap">
+    <form id="login-form" class="login-card" novalidate>
+      <header class="login-head">
+        <h1 class="login-title">✨ Welcome back</h1>
+        <p class="login-subtitle">Log in to your tasks.</p>
+      </header>
+
+      <div class="field">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          autocomplete="username"
+          placeholder="you@example.com"
+        />
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          autocomplete="current-password"
+          placeholder="••••••••"
+        />
+      </div>
+
+      <button type="submit" id="login-btn" class="login-btn">Log in</button>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+</body>
+</html>
